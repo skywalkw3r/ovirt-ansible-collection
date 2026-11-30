@@ -10,7 +10,7 @@ must not go upstream.
 | Branch | Change | Upstream reference |
 | --- | --- | --- |
 | `feature/774-dr-planned-failover` | New `planned_fail_over` tag in the `disaster_recovery` role, its own pause prompt, README section, changelog fragment | oVirt/ovirt-ansible-collection#774 |
-| `fix/dr-running-vms-list` | The saved list of running VMs was always empty; a leftover list from another direction was reused | no issue filed yet |
+| `fix/dr-running-vms-list` | The saved list of running VMs was always empty; a leftover list from another direction was reused | oVirt/ovirt-ansible-collection#812 |
 
 Nothing here has run against a real engine. Both changes were checked with ansible-lint and
 with the role's oVirt modules replaced by stubs, on ansible-core 2.16.
@@ -73,9 +73,9 @@ Run from an interactive terminal; the pause needs one.
 ## After the lab run
 
 - Add a `Tested on oVirt Engine <version> (<OS>).` line to both commits.
-- Once the issue for the list fix exists, add `Fixes: #<number>` to that commit and rename its
-  changelog fragment to start with the number.
+- Add `Fixes: #812` to the list fix commit and rename its changelog fragment to
+  `812-dr-running-vms-list.yml`.
 - Decide between `Refs: #774` and `Fixes: #774` on the planned failover commit.
 - Open the two PRs from `feature/774-dr-planned-failover` and `fix/dr-running-vms-list`, not from this branch.
-- File the issue for the list fix before its PR. Nothing has been posted upstream yet.
+- Issue 812 for the list fix is filed. No PR and no comment has been posted upstream yet.
 - When the planned failover PR is opened, post the workaround comment on issue 774. Its wording still needs approval.
