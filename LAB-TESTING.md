@@ -77,3 +77,5 @@ Run from an interactive terminal; the pause needs one.
   changelog fragment to start with the number.
 - Decide between `Refs: #774` and `Fixes: #774` on the planned failover commit.
 - Open the two PRs from `feature/774-dr-planned-failover` and `fix/dr-running-vms-list`, not from this branch.
+- File the issue for the list fix before its PR. Nothing has been posted upstream yet.
+- When the planned failover PR is opened, post the workaround comment on issue 774. Its wording still needs approval.
